@@ -1,0 +1,23 @@
+#weather-container button {
+    background-color: #835ef1;
+    padding: 9px;
+    border-radius: 10px;
+    margin: 20px;
+    left: 20px;
+    font-weight: bolder;
+    color: #fff;
+}
+
+#weather-container p {
+    color: #8897a4;
+    padding: 20px;
+}
+#cityInfo {
+    display: block;
+    width: 100%;
+    border: 3px solid #835ef1;
+    border-radius: 9px;
+    background-color: black;
+    color: #fff;
+    padding: 10px;
+}
