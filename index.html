@@ -1,28 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="currenttime.css">
-    <link rel="stylesheet" href="style.css">
-    <title>Test Project</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="current_time/style.css">
+	<link rel="stylesheet" href="weather/style.css">
+	<title>Test Project</title>
 </head>
-<body>
-   <div id="cards">
-     <h3>⏰ Current time</h3>
-    <div class="clock-container">
-     <div class="time">
-        <span id="hour">12</span>:
-        <span id="minutes">00</span>:
-        <span id="seconds">00</span>
-     </div>
-     <div class="date">
-        <span id="dayOfWeek">Monday</span>, 
-        <span id="month">December</span>
-        <span id="day">15</span>,
-        <span id="year">2025</span>
-     </div>
-    </div>
-    <script src="currenttime.js"></script>
+
+<body class="">
+	<div class="cards">
+		<div class="card bg-primary">
+			<h3>⏰ Current time</h3>
+			<div class="clock-container">
+				<div class="time">
+					<span id="hour">12</span>:
+					<span id="minutes">00</span>:
+					<span id="seconds">00</span>
+				</div>
+				<div class="date">
+					<span id="dayOfWeek">Monday</span>,
+					<span id="month">December</span>
+					<span id="day">15</span>,
+					<span id="year">2025</span>
+				</div>
+			</div>
+		</div>
+		<div class="card bg-primary">
+			<h3>🌥️ Weather</h3>
+			<div id="weather-container">
+				<input type="text" id="cityInfo" placeholder="Enter city names">
+				<button id="getInfo">Get Weather</button>
+				<p>Enter a city name to het weather information</p>
+			</div>
+		</div>
+		<div class="card bg-primary">
+			<h3> Pomodoro Timer</h3>
+			<div class="#">
+				
+				<button>Click Me</button>
+			</div>
+		</div>
+		<div class="card bg-primary">
+			<h3>Daily Quotes</h3>
+			<div class="#">
+				<button>New Quote</button>
+			</div>
+		</div>
+		<div class="card bg-primary">
+			<h3>Todo List</h3>
+			<div class="#">
+				<button>add</button>
+			</div>
+		</div>
+		<div class="card bg-primary">
+			<h3>Quick Notes</h3>
+			<div class="#">
+				<button>Click Me</button>
+			</div>
+		</div>
+		<div class="card bg-primary">
+			<h3>Goals</h3>
+			<div class="#">
+				<button>Get Weather</button>
+			</div>
+		</div>
+		<div class="card bg-primary">
+			<h3>Quick Links</h3>
+			<div class="#">
+				<button></button>
+			</div>
+		</div>
+	</div>
+	<script src="current_time/script.js"></script>
+	<script src="weather/script.js"></script>
 </body>
+
 </html>

@@ -8,8 +8,6 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 100vh;
-    overflow: hidden;
 }
 
 :root {
@@ -30,3 +28,34 @@ html.dark {
     background-color: #111;
     color: var(--primary-color);
 }
+
+body.dark .text-primary {
+    color: purple;
+}
+
+body.dark .bg-primary {
+    background-color: grey;
+}
+
+body.light .text-primary {
+    color: grey;
+}
+
+body.light .bg-primary {
+    background-color: pink;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background-color: #333645;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  height: 425px;
+}
+
