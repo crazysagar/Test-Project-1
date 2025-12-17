@@ -1,0 +1,62 @@
+#timer-container {
+    text-align: center;
+    width: 250px;
+}
+#workBtn,
+#shortBreakBtn, 
+#longBreakBtn {
+padding: 10px;
+border: 3px solid #6f61f8;
+border-radius: 9px;
+font-weight: bold;
+margin: 5px;
+cursor: pointer;
+}
+
+
+.timer {
+    padding: 20px;
+    font-weight: bolder;
+    font-size: 40px;
+    color: #6f61f8;
+}
+
+#startBtn, 
+#pauseBtn {
+    padding: 9px;
+    margin: auto;
+    border: 2px solid #6f61f8;
+    border-radius: 9px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#resetBtn {
+    /* background-color: #f14344; */
+    padding: 8px;
+    color: #fff;
+    border-radius: 7px;
+   border: 2px solid #f14344;
+   margin: 5px;
+   cursor: pointer;
+}
+
+#timer-container button.active {
+    background-color: #6f61f8;
+    color: #fff;
+}
+
+#timer-container #startBtn {
+    background-color: rgb(96, 96, 226);
+    color: #fff;
+}
+
+#timer-container #pauseBtn {
+    background-color: rgb(153, 89, 217);
+    color: #fff;
+}
+
+#timer-container #resetBtn {
+    background-color: #f14344;
+    color: #fff;
+}
