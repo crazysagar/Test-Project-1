@@ -1,0 +1,20 @@
+#note-container #noteArea {
+    padding: 10px 20px;
+    display: block;
+    margin: auto;
+    height: 250px;
+    width: 250px;
+    border: none;
+    border-radius: 10px;
+    font-style: italic;
+}
+
+#note-container #noteArea:focus {
+    border: 5px solid #6060e2;
+    box-shadow: none;
+}
+
+#note-container #savedNotice {
+    float: right;
+    color: green;
+}
