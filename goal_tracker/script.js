@@ -1,27 +1,55 @@
-const goalName = document.getElementById('goalName');
-const goalCurrent = document.getElementById('goalCurrent');
-const goalTarget = document.getElementById('goalTarget');
-const goalPercent = document.getElementById('goal-percent');
-const goalBarFill = document.getElementById('goal-bar-fill');
-const addGoalBtn = document.getElementById('addGoalBtn');
+const goalsContainer = document.querySelector('.goals-container');
+const goalNameInput = document.querySelector('.goal-name');
+const goalCurrentInput = document.querySelector('.goal-current');
+const goalTargetInput = document.querySelector('.goal-target');
+const addGoalBtn = document.querySelector('.add-goal-btn');
 
-let currentValue = 6;
+let goals = JSON.parse(localStorage.getItem('goals')) || [
+  { name: 'Complete Portfolio', current: 6, target: 10 },
+  { name: 'Learn JavaScript', current: 3, target: 4 }
+];
 
-goalCurrent.value = currentValue;
-goalTarget.value = 10;
+function saveGoals() {
+  localStorage.setItem('goals', JSON.stringify(goals));
+}
 
-addGoalBtn.addEventListener('click', function () {
-    currentValue++;
-    if(currentValue > 10) {
-     currentValue = 1 ;  
-    }
-    goalCurrent.value = currentValue;
-    const percent = currentValue * 10;
-    goalPercent.textContent = percent + "%";
-    goalBarFill.style.width = percent + "%";
+function renderGoals() {
+  goalsContainer.innerHTML = '';
 
-    if(goalName.value.trim() !== "") {
-        document.getElementById('goal-title').textContent = goalName.value;
-    };
-    
-    });
+  goals.forEach(goal => {
+    const percent = Math.round((goal.current / goal.target) * 100);
+
+    const goalItem = document.createElement('div');
+    goalItem.className = 'goal-item';
+
+    goalItem.innerHTML = `
+      <div class="goal-top">
+        <span>${goal.name}</span>
+        <span class="goal-percent">${percent}%</span>
+      </div>
+      <div class="goal-bar-bg">
+        <div class="goal-bar-fill" style="width:${percent}%"></div>
+      </div>
+    `;
+
+    goalsContainer.appendChild(goalItem);
+  });
+}
+
+addGoalBtn.addEventListener('click', () => {
+  const name = goalNameInput.value.trim();
+  const current = Number(goalCurrentInput.value);
+  const target = Number(goalTargetInput.value);
+
+  if (!name || current <= 0 || target <= 0 || current > target) return;
+
+  goals.push({ name, current, target });
+  saveGoals();
+  renderGoals();
+
+  goalNameInput.value = '';
+  goalCurrentInput.value = '';
+  goalTargetInput.value = '';
+});
+
+renderGoals();
