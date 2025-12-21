@@ -7,18 +7,28 @@
 	<link rel="stylesheet" href="style.css">
 	<link rel="stylesheet" href="current_time/style.css">
 	<link rel="stylesheet" href="weather/style.css">
+	<link rel="stylesheet" href="pomodoro_timer/style.css">
+	<link rel="stylesheet" href="daily_quote/style.css">
+	<link rel="stylesheet" href="todo_list/style.css">
+	<link rel="stylesheet" href="quick_notes/style.css">
+	<link rel="stylesheet" href="goal_tracker/style.css">
+	<link rel="stylesheet" href="quick_links/style.css">
 	<title>Test Project</title>
 </head>
 
 <body class="">
+	<div class="header-container">
+    <h1 id="greeting">Hello!</h1>
+    <button id="themeToggle">🌞</button>
+</div>
+
+
 	<div class="cards">
 		<div class="card bg-primary">
 			<h3>⏰ Current time</h3>
 			<div class="clock-container">
 				<div class="time">
-					<span id="hour">12</span>:
-					<span id="minutes">00</span>:
-					<span id="seconds">00</span>
+					<span id="hour">12</span>:<span id="minutes">00</span>:<span id="seconds">00</span>
 				</div>
 				<div class="date">
 					<span id="dayOfWeek">Monday</span>,
@@ -37,45 +47,91 @@
 			</div>
 		</div>
 		<div class="card bg-primary">
-			<h3> Pomodoro Timer</h3>
-			<div class="#">
-				
-				<button>Click Me</button>
+			<h3>⏱️ Pomodoro Timer</h3>
+			<div id="timer-container">
+				<div class="modes">
+					<button id="workBtn" class="active">Work</button>
+					<button id="shortBreakBtn">Short Break</button>
+					<button id="longBreakBtn">Long Break</button>
+				</div>
+				<div class="timer">
+					<span id="pomodoro-min">25</span>:<span id="pomodoro-sec">00</span>
+				</div>
+				<div class="controls">
+					<button id="startBtn">Start</button>
+					<button id="pauseBtn">Pause</button>
+				</div>
+				<button id="resetBtn">Reset</button>
 			</div>
 		</div>
 		<div class="card bg-primary">
-			<h3>Daily Quotes</h3>
-			<div class="#">
-				<button>New Quote</button>
+			<h3>☁️ Daily Quotes</h3>
+			<div id="quote-container">
+				<p id="quoteText">"succcess is not final, failure is not fatal: it is the courage to continue that
+					counts."</p>
+				<small id="quoteAuthor">-Winston Churchill</small>
+				<button id="quoteBtn">New Quote</button>
 			</div>
 		</div>
 		<div class="card bg-primary">
-			<h3>Todo List</h3>
-			<div class="#">
-				<button>add</button>
+			<h3> ✅ Todo List</h3>
+			<div id="todo-container">
+				<div class="wrap">
+					<input type="text" id="inputTask" placeholder="Enter list for today" autocomplete="off">
+					<button id="listAddBtn">Add List</button>
+				</div>
+				<ul id="taskList"></ul>
 			</div>
 		</div>
 		<div class="card bg-primary">
-			<h3>Quick Notes</h3>
-			<div class="#">
-				<button>Click Me</button>
+			<h3>📝 Quick Notes</h3>
+			<div id="note-container">
+				<textarea id="noteArea" placeholder="Write your notes here....."></textarea>
+				<small id="savedNotice">Saved ✓</small>
 			</div>
 		</div>
 		<div class="card bg-primary">
-			<h3>Goals</h3>
-			<div class="#">
-				<button>Get Weather</button>
+			<h3>🎯 Goals</h3>
+
+			<div class="goals-container"></div>
+
+			<div class="goal-form">
+				<input type="text" class="goal-name" placeholder="Goal name..." />
+
+				<div class="goal-numbers">
+					<input type="number" class="goal-current" placeholder="Current" />
+					<input type="number" class="goal-target" placeholder="Target" />
+				</div>
+
+				<button class="add-goal-btn">Add Goal</button>
 			</div>
 		</div>
 		<div class="card bg-primary">
-			<h3>Quick Links</h3>
-			<div class="#">
-				<button></button>
+			<h3>🔗 Quick Links</h3>
+
+			<div id="quick-links">
+				<a href="https://www.google.com" target="_blank">Google</a>
+				<a href="https://www.youtube.com" target="_blank">YouTube</a>
+				<a href="https://github.com" target="_blank">GitHub</a>
+				<a href="https://chat.openai.com" target="_blank">ChatGPT</a>
+
+				<input type="text" id="link-name" placeholder="Link name">
+				<input type="text" id="link-url" placeholder="https://example.com">
+				<button id="add-link-btn">Add Link</button>
 			</div>
 		</div>
+
+
 	</div>
 	<script src="current_time/script.js"></script>
 	<script src="weather/script.js"></script>
+	<script src="pomodoro_timer/script.js"></script>
+	<script src="daily_quote/script.js"></script>
+	<script src="todo_list/script.js"></script>
+	<script src="quick_notes/script.js"></script>
+	<script src="goal_tracker/script.js"></script>
+	<script src="quick_links/script.js"></script>
+	<script src="script.js"></script>
 </body>
 
 </html>
