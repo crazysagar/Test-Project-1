@@ -1,0 +1,43 @@
+#quick-links {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+#quick-links a {
+  background: #1e293b;
+  color: #e5e7eb;
+  padding: 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  text-align: center;
+  font-size: 14px;
+}
+
+#quick-links a:hover {
+  background: #6366f1;
+}
+
+#link-name,
+#link-url,
+#add-link-btn {
+  grid-column: span 2;
+}
+
+#link-name,
+#link-url {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+#add-link-btn {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  cursor: pointer;
+}
